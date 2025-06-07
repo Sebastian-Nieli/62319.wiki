@@ -37,15 +37,15 @@
 * Operacje rezerwacji i anulowania są zabezpieczone (dostęp tylko dla zalogowanych).
 
 **Wydajność:**
-Aplikacja działa płynnie przy standardowym ruchu użytkowników.
+> Aplikacja działa płynnie przy standardowym ruchu użytkowników.
 
 **Skalowalność:**
-Struktura kodu i bazy danych umożliwia łatwą rozbudowę o nowe funkcje, np. powiadomienia mailowe.
+> Struktura kodu i bazy danych umożliwia łatwą rozbudowę o nowe funkcje, np. powiadomienia mailowe.
 
 **Dostępność i responsywność:**
-Aplikacja działa w przeglądarce na komputerze i urządzeniach mobilnych.
-Interfejs jest czytelny i prosty w obsłudze.
+> Aplikacja działa w przeglądarce na komputerze i urządzeniach mobilnych.
+> Interfejs jest czytelny i prosty w obsłudze.
 
 **Łatwość wdrożenia:**
-Projekt można uruchomić lokalnie za pomocą Flask, SQLite oraz prostych poleceń z README.md.
+> Projekt można uruchomić lokalnie za pomocą Flask, SQLite oraz prostych poleceń z README.md.
 
